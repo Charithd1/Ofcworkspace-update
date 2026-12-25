@@ -14,6 +14,22 @@ Dasari Lakshmi Charith. Status as of 25 December 2026.
 | Can I see and control what they do? | Yes, on the desktop. There is also a phone page. | [App screens](01-working.md#2-the-app-shows-what-the-agents-are-doing) |
 | Can it finish unseen tasks alone? | **No. 0 of 10 passed** in the last strict test (2 December). | [What failed](02-failed.md) |
 
+## The website the agents built
+
+Monsoon Bean, a demo cafe site with a menu, table booking and an owner page. The agents built, reviewed and fixed it in 21 minutes on 8 December.
+
+![Home page](screenshots/website/01-home.png)
+
+| Menu | Table booking |
+|---|---|
+| ![Menu with prices in rupees](screenshots/website/02-menu.png) | ![Table booked, with a booking code](screenshots/website/03-table-booked.png) |
+
+| Owner page | Phone size |
+|---|---|
+| ![Owner page with bookings](screenshots/website/04-owner-portal.png) | ![Home, menu and booking at phone size](screenshots/website/05-phone-size.png) |
+
+[How it was built, minute by minute](01-working.md) · [Code and how to run it](website)
+
 ## What OFCWorkspace is
 
 A desktop app that runs a small team of AI agents on my own computer. I describe a job. A head agent plans it, gives parts to other agents, and has the result checked.
@@ -32,8 +48,6 @@ The weak point today is **finishing unseen work correctly without help**.
 2. [What failed, and why](02-failed.md)
 3. [What remains](03-remaining.md)
 4. [References](04-references.md)
-
-The [website the agents built](website) is included, so you can run it.
 
 ## About the proof
 
