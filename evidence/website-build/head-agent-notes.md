@@ -1,4 +1,4 @@
-## Active Plan: Monsoon Bean Cafe Website (`C:\Users\me\ofcworkspace\cafe-website`)
+## Active Plan: Monsoon Bean Cafe Website (`C:\Users\22eg1\ofcworkspace\cafe-website`)
 - **Status:** **Complete & Verified (`23/23` E2E tests passing + headless Chrome mobile `375x812` & desktop `1280x800` QA passing; live `node server.js` running on `http://127.0.0.1:3100`).**
 - **Requirements:** Home page, INR `â‚¹` menu with category/dietary/search filters, opening hours, table booking with atomic overbooking prevention (`20` seats/slot), owner sign-in to confirm/cancel bookings and edit menu, zero passwords shown on any page, SQLite persistence, single-command localhost-only launch on `127.0.0.1:3100`, mobile + desktop responsive.
 - **Tasks:**
@@ -8,7 +8,7 @@
   - `mb-fix-def01` (`done`, `worker-monsoon-backend-fix`, `opencode/deepseek-v4.1-flash-free`): atomic `BEGIN IMMEDIATE` capacity check on `Cancelled -> Confirmed` (`409` when slot full); promoted `todo` to passing assertion (`23/23` passing).
 
 
-## Active Plan: Aurelle Fashion & Lifestyle Store (`C:\Users\me\ofcworkspace\fashion-lifestyle-store`)
+## Active Plan: Aurelle Fashion & Lifestyle Store (`C:\Users\22eg1\ofcworkspace\fashion-lifestyle-store`)
 - **Status:** **Complete & Verified (`22/22` E2E tests passing + real headless Chrome 375x812 mobile QA passing; live `node server.js` running on `http://127.0.0.1:3000`).**
 - **Manager:** `god` (Atlas, Antigravity).
 - **Previous Store Build (`fls-backend-api`, `fls-shopper-ui`, `fls-admin-ui`, `fls-qa-e2e`):** `done` (`20/20` E2E tests passing).

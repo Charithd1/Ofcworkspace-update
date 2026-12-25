@@ -18,12 +18,12 @@ OFCWorkspace is not written from scratch. It extends Munder Difflin with plannin
 
 | Folder | What it holds |
 |---|---|
-| [website](website) | The cafe site as the agents left it |
+| [website](website) | The cafe site exactly as the agents left it |
 | [evidence/website-build](evidence/website-build) | Log, tasks given to each agent, their reports, today's test output |
 | [evidence/strict-test](evidence/strict-test) | All five strict tests, and the runs that did not count |
 | [evidence/app](evidence/app) | Report on the new screens and their tests |
 
-In the logs, `god` is the name the software uses for the head agent. Some links in these working documents point to files on my PC and will not open here. My Windows user name in file paths has been replaced with `me`.
+In the logs, `god` is the name the software uses for the head agent. Some links in these working documents point to files on my PC and will not open here.
 
 ## Run the website yourself
 

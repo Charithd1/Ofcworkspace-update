@@ -1,6 +1,6 @@
 # OFCWorkspace Supervision Interface — Phases 1–3 & Leftover Fixes Report
 
-Branch: `implementation/supervision-p1` (branched from `bf3f5f3` in worktree `C:\Users\me\.codex\worktrees\ofc-supervision-p1`)
+Branch: `implementation/supervision-p1` (branched from `bf3f5f3` in worktree `C:\Users\22eg1\.codex\worktrees\ofc-supervision-p1`)
 
 ---
 
@@ -83,7 +83,7 @@ Branch: `implementation/supervision-p1` (branched from `bf3f5f3` in worktree `C:
 
 ## 3. Live Visual Verification Screenshots
 
-All 7 views were captured against the built Electron app (`electron-vite build`) running in an isolated temporary profile/harness (`C:\Users\me\.codex\worktrees\ofc-supervision-p1\out\main\index.js`):
+All 7 views were captured against the built Electron app (`electron-vite build`) running in an isolated temporary profile/harness (`C:\Users\22eg1\.codex\worktrees\ofc-supervision-p1\out\main\index.js`):
 
 - [01-inbox.png](screenshots/01-inbox.png) — Unified Inbox (`All`, `Blocking`, `Errors`, `Review`), mismatch substitution & timed default countdown, budget cap warning, recovery item, and `If ignored` consequences.
 - [02-fleet-board.png](screenshots/02-fleet-board.png) — Fleet Board grouped by attention (`Needs you`, `Failed / Stalled`, `Working`), mismatch badges, route labels, live budget bars, and workspace OpenRouter `:free/day` counter.

@@ -1,6 +1,6 @@
 # Monsoon Bean Cafe Website — Shared Technical Contract
 
-Workspace: `C:\Users\me\ofcworkspace\cafe-website`
+Workspace: `C:\Users\22eg1\ofcworkspace\cafe-website`
 
 ## 1. Runtime & Constraints
 - Node.js v24 built-ins ONLY (`node:http`, `node:sqlite`, `node:crypto`, `node:fs`, `node:path`). Zero third-party npm packages (`no node_modules`).
