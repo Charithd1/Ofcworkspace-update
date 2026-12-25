@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-08T05-22-53-975Z-59778f",
+  "conversation": "worker-monsoon-backend-fix",
+  "in_reply_to": null,
+  "from": "god",
+  "to": "worker-monsoon-backend-fix",
+  "act": "request",
+  "subject": "Monsoon Backend Fix",
+  "body": "[AUTONOMOUS WORKER TASK — no interactive human is watching. Work autonomously; do not ask interactive questions.] You may edit ONLY these paths: db.js, server.js. Ask god before touching any other file. Keep a copy of a working file before changing it. The task starts now: 1) OBJECTIVE: Fix DEF-01 reported in REVIEW.md so re-confirming a Cancelled booking cannot exceed the 20-seat slot cap. 2) OUTPUT: Update db.js (updateBookingStatus uses BEGIN IMMEDIATE: if target status is 'Confirmed' and current status is 'Cancelled', sum active ('Pending','Confirmed') guests for that (booking_date, booking_time) and return { ok: false, remainingSeats } without updating if bookedSeats + booking.guests > MAX_SLOT_SEATS; otherwise update and return { ok: true, booking }) and server.js (PATCH /api/owner/bookings/:id returns 409 { error, remainingSeats } when !result.ok). Also remove the { todo: ... } option on line 775-778 of tests/e2e.test.mjs? NO - leave tests/e2e.test.mjs untouched per owns; just fix db.js and server.js and verify with `npm test`. 3) TOOLS & REFS: Read REVIEW.md (DEF-01), db.js around line 548, and server.js around line 526. 4) BOUNDARIES: Edit ONLY db.js and server.js. Send a 'done' message to god via $env:AGENT_DIR\\outbox\\done.json when verified.\n\n[CAPABILITIES] Before you start, consult your capability catalog — run the `/capabilities` skill (or read `$AGENT_DIR/.claude/skills/capabilities/SKILL.md`). It lists your temporal date-range skills (`/today`, `/last30Days`, `/lastQuarter`, …) and the integrations available to you (reached via the loopback broker) and how to call each. For any time-scoped work, resolve the dates with those skills instead of computing them by hand.\n\n[WORKER COMPLETION] When finished, signal done by sending ONE outbox message to god with \"act\":\"done\" and a short result summary — that releases this ephemeral worker (terminal closed; your branch is handed to god). Do NOT push to any remote; god is the sole integrator.",
+  "hops": 0,
+  "requires_reply": true,
+  "needs_human": false,
+  "created_at": "2026-12-08T05:22:53.975Z"
+}

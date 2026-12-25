@@ -1,0 +1,221 @@
+TAP version 13
+# (node:29440) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Aurelle Fashion & Lifestyle Store — End-to-End QA Suite
+    # Subtest: Health & Static Assets
+        # Subtest: GET /api/health returns Aurelle INR status
+        ok 1 - GET /api/health returns Aurelle INR status
+          ---
+          duration_ms: 28.414776
+          type: 'test'
+          ...
+        # Subtest: serves all storefront & admin static assets with proper MIME types
+        ok 2 - serves all storefront & admin static assets with proper MIME types
+          ---
+          duration_ms: 43.576693
+          type: 'test'
+          ...
+        # Subtest: supports SPA fallback for extensionless routes and returns 404 for missing files
+        ok 3 - supports SPA fallback for extensionless routes and returns 404 for missing files
+          ---
+          duration_ms: 4.566492
+          type: 'test'
+          ...
+        # Subtest: blocks encoded path traversal attempts with 403
+        ok 4 - blocks encoded path traversal attempts with 403
+          ---
+          duration_ms: 4.877849
+          type: 'test'
+          ...
+        1..4
+    ok 1 - Health & Static Assets
+      ---
+      duration_ms: 82.172017
+      type: 'suite'
+      ...
+    # Subtest: Catalog, Search, Filters & Product Detail
+        # Subtest: returns all 14 seeded products across 4 categories and 8 featured pieces
+        ok 1 - returns all 14 seeded products across 4 categories and 8 featured pieces
+          ---
+          duration_ms: 20.97585
+          type: 'test'
+          ...
+        # Subtest: supports search (q), size, color, minPrice, maxPrice, inStock, and sorting
+        ok 2 - supports search (q), size, color, minPrice, maxPrice, inStock, and sorting
+          ---
+          duration_ms: 19.249136
+          type: 'test'
+          ...
+        # Subtest: fetches product detail with size/color variants and out-of-stock variant metadata
+        ok 3 - fetches product detail with size/color variants and out-of-stock variant metadata
+          ---
+          duration_ms: 2.349756
+          type: 'test'
+          ...
+        1..3
+    ok 2 - Catalog, Search, Filters & Product Detail
+      ---
+      duration_ms: 42.978148
+      type: 'suite'
+      ...
+    # Subtest: Authentication & Authorization
+        # Subtest: supports shopper signup, login, /api/auth/me, logout, invalid login (401), and admin RBAC (403)
+        ok 1 - supports shopper signup, login, /api/auth/me, logout, invalid login (401), and admin RBAC (403)
+          ---
+          duration_ms: 192.251648
+          type: 'test'
+          ...
+        1..1
+    ok 3 - Authentication & Authorization
+      ---
+      duration_ms: 192.642971
+      type: 'suite'
+      ...
+    # Subtest: Wishlist Toggle
+        # Subtest: reads seeded wishlist and toggles items on and off for logged-in shopper
+        ok 1 - reads seeded wishlist and toggles items on and off for logged-in shopper
+          ---
+          duration_ms: 49.234622
+          type: 'test'
+          ...
+        1..1
+    ok 4 - Wishlist Toggle
+      ---
+      duration_ms: 49.444241
+      type: 'suite'
+      ...
+    # Subtest: Promo / Discount Code Validation
+        # Subtest: validates WELCOME10, FESTIVE500, LOOM15 and rejects invalid or under-minimum codes
+        ok 1 - validates WELCOME10, FESTIVE500, LOOM15 and rejects invalid or under-minimum codes
+          ---
+          duration_ms: 12.412506
+          type: 'test'
+          ...
+        1..1
+    ok 5 - Promo / Discount Code Validation
+      ---
+      duration_ms: 12.531672
+      type: 'suite'
+      ...
+    # Subtest: Checkout & Order Tracking
+        # Subtest: returns 402 and leaves stock untouched on simulateStatus: "fail"
+        ok 1 - returns 402 and leaves stock untouched on simulateStatus: "fail"
+          ---
+          duration_ms: 3.94442
+          type: 'test'
+          ...
+        # Subtest: processes UPI, Card, and COD orders with accurate shipping rules, stock decrements, and tracking
+        ok 2 - processes UPI, Card, and COD orders with accurate shipping rules, stock decrements, and tracking
+          ---
+          duration_ms: 60.71882
+          type: 'test'
+          ...
+        1..2
+    ok 6 - Checkout & Order Tracking
+      ---
+      duration_ms: 64.851821
+      type: 'suite'
+      ...
+    # Subtest: Owner Admin Portal Flows
+        # Subtest: exercises dashboard, product CRUD, inline stock update, order status + cancel restock, discounts CRUD, and customers leak check
+        ok 1 - exercises dashboard, product CRUD, inline stock update, order status + cancel restock, discounts CRUD, and customers leak check
+          ---
+          duration_ms: 71.560386
+          type: 'test'
+          ...
+        1..1
+    ok 7 - Owner Admin Portal Flows
+      ---
+      duration_ms: 71.690187
+      type: 'suite'
+      ...
+    # Subtest: Responsive CSS, HTML, Assets & INR Formatting
+        # Subtest: index.html includes viewport meta tag, CSS links, and module entry
+        ok 1 - index.html includes viewport meta tag, CSS links, and module entry
+          ---
+          duration_ms: 0.381305
+          type: 'test'
+          ...
+        # Subtest: styles.css and admin.css define mobile-first responsive breakpoints and overflow safeguards
+        ok 2 - styles.css and admin.css define mobile-first responsive breakpoints and overflow safeguards
+          ---
+          duration_ms: 0.357177
+          type: 'test'
+          ...
+        # Subtest: assets.js covers all 14 seeded artTypes with distinct SVG artwork and formats INR properly
+        ok 3 - assets.js covers all 14 seeded artTypes with distinct SVG artwork and formats INR properly
+          ---
+          duration_ms: 6.20133
+          type: 'test'
+          ...
+        1..3
+    ok 8 - Responsive CSS, HTML, Assets & INR Formatting
+      ---
+      duration_ms: 7.055158
+      type: 'suite'
+      ...
+    # Subtest: Owner Photo Upload & Safe DB Upgrade
+        # Subtest: refuses unauthenticated and non-admin photo uploads
+        ok 1 - refuses unauthenticated and non-admin photo uploads
+          ---
+          duration_ms: 50.996577
+          type: 'test'
+          ...
+        # Subtest: rejects disguised wrong file types and files larger than 3 MB
+        ok 2 - rejects disguised wrong file types and files larger than 3 MB
+          ---
+          duration_ms: 58.898942
+          type: 'test'
+          ...
+        # Subtest: uploads JPG, PNG, and WebP with random filenames and exposes imageUrl in product APIs
+        ok 3 - uploads JPG, PNG, and WebP with random filenames and exposes imageUrl in product APIs
+          ---
+          duration_ms: 67.218491
+          type: 'test'
+          ...
+        # Subtest: upgrades an existing database missing image_url without losing existing data
+        ok 4 - upgrades an existing database missing image_url without losing existing data
+          ---
+          duration_ms: 11.045561
+          type: 'test'
+          ...
+        1..4
+    ok 9 - Owner Photo Upload & Safe DB Upgrade
+      ---
+      duration_ms: 188.413621
+      type: 'suite'
+      ...
+    # Subtest: 11. Shopper Self-Serve Order Cancellation & Authorization
+        # Subtest: lets a signed-in shopper cancel pre-ship orders with a reason, restores stock, refunds paid orders, and blocks unauthorized or post-ship cancels
+        ok 1 - lets a signed-in shopper cancel pre-ship orders with a reason, restores stock, refunds paid orders, and blocks unauthorized or post-ship cancels
+          ---
+          duration_ms: 149.678383
+          type: 'test'
+          ...
+        # Subtest: exposes shopper cancellation UI, tracking & admin reason rendering, and mobile styles
+        ok 2 - exposes shopper cancellation UI, tracking & admin reason rendering, and mobile styles
+          ---
+          duration_ms: 1.343952
+          type: 'test'
+          ...
+        1..2
+    ok 10 - 11. Shopper Self-Serve Order Cancellation & Authorization
+      ---
+      duration_ms: 151.215364
+      type: 'suite'
+      ...
+    1..10
+ok 1 - Aurelle Fashion & Lifestyle Store — End-to-End QA Suite
+  ---
+  duration_ms: 992.05164
+  type: 'suite'
+  ...
+1..1
+# tests 22
+# suites 11
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1113.043759

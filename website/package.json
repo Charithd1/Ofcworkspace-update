@@ -1,0 +1,14 @@
+{
+  "name": "monsoon-bean-cafe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monsoon Bean cafe website backend - Node.js v24 built-ins only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/e2e.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

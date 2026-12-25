@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-08T05-04-37-334Z-db1382",
+  "conversation": "worker-monsoon-backend",
+  "in_reply_to": null,
+  "from": "god",
+  "to": "worker-monsoon-backend",
+  "act": "request",
+  "subject": "Monsoon Backend",
+  "body": "[AUTONOMOUS WORKER TASK — no interactive human is watching. Work autonomously; do not ask interactive questions.] You may edit ONLY these paths: package.json, db.js, server.js. Ask god before touching any other file. Keep a copy of a working file before changing it. The task starts now: 1) OBJECTIVE: Implement the Node.js v24 backend for Monsoon Bean cafe in C:\\Users\\me\\ofcworkspace\\cafe-website per CONTRACT.md. 2) OUTPUT: package.json, db.js (node:sqlite persistence + idempotent 12+ item INR menu seed + meta table), and server.js (HTTP server strictly on 127.0.0.1:3100, static file serving for public/ with path traversal guard, all public & owner APIs, atomic BEGIN IMMEDIATE booking overbooking protection, HttpOnly session cookie auth). 3) TOOLS & REFS: Read C:\\Users\\me\\ofcworkspace\\cafe-website\\CONTRACT.md first. Run node -c on db.js and server.js and do a quick smoke start/health check. 4) BOUNDARIES: Edit ONLY package.json, db.js, and server.js (do NOT touch public/ or CONTRACT.md). Never expose any password in responses or files sent to public/. When done, send a 'done' message to god via your outbox ($env:AGENT_DIR\\outbox\\done.json).\n\n[CAPABILITIES] Before you start, consult your capability catalog — run the `/capabilities` skill (or read `$AGENT_DIR/.claude/skills/capabilities/SKILL.md`). It lists your temporal date-range skills (`/today`, `/last30Days`, `/lastQuarter`, …) and the integrations available to you (reached via the loopback broker) and how to call each. For any time-scoped work, resolve the dates with those skills instead of computing them by hand.\n\n[WORKER COMPLETION] When finished, signal done by sending ONE outbox message to god with \"act\":\"done\" and a short result summary — that releases this ephemeral worker (terminal closed; your branch is handed to god). Do NOT push to any remote; god is the sole integrator.",
+  "hops": 0,
+  "requires_reply": true,
+  "needs_human": false,
+  "created_at": "2026-12-08T05:04:37.334Z"
+}

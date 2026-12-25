@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monsoon Bean — Cafe</title>
+  <meta name="description" content="Monsoon Bean cafe — menu, opening hours and table booking.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌧️</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#/home"><span class="logo-mark" aria-hidden="true">🌧️</span> Monsoon Bean</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#/home" data-nav="home">Home</a>
+        <a href="#/menu" data-nav="menu">Menu</a>
+        <a href="#/hours" data-nav="hours">Hours</a>
+        <a href="#/book" data-nav="book">Book a Table</a>
+        <a href="#/owner" data-nav="owner" class="nav-owner">Owner</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HOME ============ -->
+    <section id="view-home" class="view active">
+      <div class="hero">
+        <div class="container">
+          <p class="hero-kicker">Brewed for the rain</p>
+          <h1 id="hero-name">Monsoon Bean</h1>
+          <p class="hero-tagline" id="hero-tagline">Speciality coffee, warm chai and fresh bakes — your neighbourhood monsoon hideout.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/menu">Explore the menu</a>
+            <a class="btn btn-ghost" href="#/book">Book a table</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <section class="section">
+          <div class="section-head">
+            <h2>Featured this season</h2>
+            <a class="link" href="#/menu">See full menu →</a>
+          </div>
+          <div id="featured-grid" class="card-grid" aria-live="polite">
+            <p class="muted">Loading featured items…</p>
+          </div>
+        </section>
+
+        <section class="section split">
+          <div class="panel">
+            <h2>Opening hours</h2>
+            <p class="hours-summary" id="home-hours-summary">Mon–Fri 8:00 AM – 10:00 PM · Sat–Sun 8:30 AM – 11:00 PM</p>
+            <ul class="hours-list" id="home-hours-list"></ul>
+            <a class="link" href="#/hours">Full details →</a>
+          </div>
+          <div class="panel">
+            <h2>Visit us</h2>
+            <ul class="contact-list">
+              <li><strong>Address:</strong> <span id="home-address">—</span></li>
+              <li><strong>Phone:</strong> <span id="home-phone">—</span></li>
+              <li><strong>Currency:</strong> Indian Rupee (₹)</li>
+            </ul>
+            <a class="btn btn-primary" href="#/book">Reserve your table</a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="view-menu" class="view">
+      <div class="container">
+        <div class="section-head page-head">
+          <div>
+            <h1>Our menu</h1>
+            <p class="muted">All prices in Indian Rupees (₹).</p>
+          </div>
+        </div>
+
+        <div class="filters" role="search">
+          <input type="search" id="menu-search" class="input-search" placeholder="Search dishes, coffee, chai…" aria-label="Search menu">
+          <label class="sr-only" for="menu-diet">Dietary filter</label>
+          <select id="menu-diet">
+            <option value="">All dietary</option>
+            <option value="Veg">Veg</option>
+            <option value="Vegan">Vegan</option>
+            <option value="Gluten-Free">Gluten-Free</option>
+          </select>
+        </div>
+        <div class="chip-row" id="menu-cats" aria-label="Category filters"></div>
+
+        <p class="muted" id="menu-count"></p>
+        <div id="menu-grid" class="card-grid" aria-live="polite">
+          <p class="muted">Loading menu…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOURS ============ -->
+    <section id="view-hours" class="view">
+      <div class="container narrow">
+        <div class="page-head">
+          <h1>Opening hours</h1>
+          <p class="muted">Kitchen takes last orders 30 minutes before closing.</p>
+        </div>
+        <div class="panel">
+          <ul class="hours-list detailed" id="hours-list">
+            <li class="muted">Loading hours…</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h2>Table reservations</h2>
+          <p>Bookable hourly slots run <strong>09:00 – 21:00</strong> on weekdays and <strong>09:00 – 22:00</strong> on weekends. Each seat slot seats up to <strong>20 guests</strong>, parties up to <strong>8</strong>.</p>
+          <a class="btn btn-primary" href="#/book">Check availability</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section id="view-book" class="view">
+      <div class="container">
+        <div class="page-head">
+          <h1>Book a table</h1>
+          <p class="muted">Pick a date to see live seat availability. Maximum party size is 8.</p>
+        </div>
+
+        <div class="book-layout">
+          <form id="booking-form" class="panel form-panel" novalidate>
+            <div class="form-row">
+              <label for="bk-date">Date</label>
+              <input type="date" id="bk-date" required>
+            </div>
+
+            <div class="form-row">
+              <span class="label-like">Available slots <span id="bk-slots-note" class="muted"></span></span>
+              <div id="slot-chips" class="chip-grid" aria-live="polite">
+                <p class="muted">Choose a date to load slots.</p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="bk-guests">Guests</label>
+              <select id="bk-guests" required></select>
+            </div>
+
+            <div class="form-row">
+              <label for="bk-name">Name</label>
+              <input type="text" id="bk-name" minlength="2" maxlength="80" required autocomplete="name" placeholder="Your name">
+            </div>
+
+            <div class="form-row">
+              <label for="bk-phone">Phone</label>
+              <input type="tel" id="bk-phone" required autocomplete="tel" inputmode="numeric" placeholder="7–15 digits">
+            </div>
+
+            <p id="bk-error" class="form-error" hidden role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-block" id="bk-submit">Confirm booking</button>
+          </form>
+
+          <aside class="panel" id="booking-result" aria-live="polite">
+            <h2>Your reservation</h2>
+            <div id="booking-result-body">
+              <p class="muted">Select a date and slot, then confirm. You'll receive a booking code to track your reservation.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OWNER PORTAL ============ -->
+    <section id="view-owner" class="view">
+      <div class="container">
+        <div id="owner-login" class="login-card" hidden>
+          <h1>Owner portal</h1>
+          <p class="muted">Sign in to manage bookings and edit the menu.</p>
+          <form id="owner-login-form">
+            <div class="form-row">
+              <label for="owner-password">Password</label>
+              <input type="password" id="owner-password" required autocomplete="current-password">
+            </div>
+            <p id="owner-login-error" class="form-error" hidden role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+          </form>
+        </div>
+
+        <div id="owner-panel" hidden>
+          <div class="owner-head">
+            <h1>Owner portal</h1>
+            <button id="owner-logout" class="btn btn-ghost" type="button">Sign out</button>
+          </div>
+
+          <div id="owner-summary" class="summary-grid"></div>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Bookings</h2>
+              <div class="filters">
+                <select id="bk-filter-status" aria-label="Filter bookings by status">
+                  <option value="">All statuses</option>
+                  <option value="Pending">Pending</option>
+                  <option value="Confirmed">Confirmed</option>
+                  <option value="Cancelled">Cancelled</option>
+                </select>
+                <input type="date" id="bk-filter-date" aria-label="Filter bookings by date">
+                <button type="button" class="btn" id="bk-refresh">Refresh</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Code</th><th>Date</th><th>Time</th><th>Guests</th>
+                    <th>Name</th><th>Phone</th><th>Status</th><th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="bookings-body">
+                  <tr><td colspan="8" class="muted">Loading…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Menu editor</h2>
+              <button type="button" class="btn btn-primary" id="menu-add-btn">Add item</button>
+            </div>
+
+            <form id="menu-form" hidden>
+              <input type="hidden" id="mf-id">
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="mf-name">Name</label>
+                  <input type="text" id="mf-name" required maxlength="80">
+                </div>
+                <div class="form-row">
+                  <label for="mf-category">Category</label>
+                  <select id="mf-category" required>
+                    <option>Coffee</option>
+                    <option>Tea &amp; Chai</option>
+                    <option>Bakery</option>
+                    <option>Savory</option>
+                    <option>Cold Brews</option>
+                  </select>
+                </div>
+                <div class="form-row span2">
+                  <label for="mf-description">Description</label>
+                  <textarea id="mf-description" rows="2" required maxlength="300"></textarea>
+                </div>
+                <div class="form-row">
+                  <label for="mf-price">Price (₹)</label>
+                  <input type="number" id="mf-price" min="1" max="100000" required>
+                </div>
+                <div class="form-row">
+                  <label for="mf-dietary">Dietary</label>
+                  <select id="mf-dietary" required>
+                    <option>Veg</option>
+                    <option>Vegan</option>
+                    <option>Gluten-Free</option>
+                  </select>
+                </div>
+                <div class="form-row check">
+                  <label><input type="checkbox" id="mf-available" checked> Available</label>
+                  <label><input type="checkbox" id="mf-featured"> Featured</label>
+                </div>
+              </div>
+              <p id="mf-error" class="form-error" hidden role="alert"></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="mf-save">Save</button>
+                <button type="button" class="btn btn-ghost" id="mf-cancel">Cancel</button>
+              </div>
+            </form>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th><th>Category</th><th>Price</th><th>Dietary</th>
+                    <th>Available</th><th>Featured</th><th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="menu-body">
+                  <tr><td colspan="7" class="muted">Loading…</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>🌧️ Monsoon Bean</strong>
+        <p class="muted" id="footer-tagline">Speciality coffee &amp; bakes.</p>
+      </div>
+      <div>
+        <p id="footer-address">—</p>
+        <p id="footer-phone">—</p>
+      </div>
+      <div>
+        <p><a href="#/hours">Opening hours</a></p>
+        <p><a href="#/book">Book a table</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

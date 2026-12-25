@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-08T05-04-46-689Z-436690",
+  "conversation": "worker-monsoon-frontend",
+  "in_reply_to": null,
+  "from": "god",
+  "to": "worker-monsoon-frontend",
+  "act": "request",
+  "subject": "Monsoon Frontend",
+  "body": "[AUTONOMOUS WORKER TASK — no interactive human is watching. Work autonomously; do not ask interactive questions.] You may edit ONLY these paths: public/index.html, public/styles.css, public/app.js, public/admin.js. Ask god before touching any other file. Keep a copy of a working file before changing it. The task starts now: 1) OBJECTIVE: Build the responsive Monsoon Bean cafe storefront and owner portal under C:\\Users\\me\\ofcworkspace\\cafe-website\\public per CONTRACT.md. 2) OUTPUT: public/index.html, public/styles.css, public/app.js (Home with featured INR items & hours summary, Menu with INR prices + category/dietary/search filters, Opening Hours view, Table Booking with live slot availability & overbooking error handling), and public/admin.js (Owner sign-in, Bookings list with Confirm/Cancel + filters, Menu Editor with Add/Edit/Delete). 3) TOOLS & REFS: Read C:\\Users\\me\\ofcworkspace\\cafe-website\\CONTRACT.md first. 4) BOUNDARIES: Edit ONLY public/index.html, public/styles.css, public/app.js, and public/admin.js (do NOT touch db.js, server.js, or CONTRACT.md). CRITICAL: Show NO passwords, hints, or default credentials anywhere in HTML/CSS/JS. Ensure clean responsive layout on 375px mobile and desktop with zero horizontal overflow. When done, send a 'done' message to god via your outbox ($env:AGENT_DIR\\outbox\\done.json).\n\n[CAPABILITIES] Before you start, consult your capability catalog — run the `/capabilities` skill (or read `$AGENT_DIR/.claude/skills/capabilities/SKILL.md`). It lists your temporal date-range skills (`/today`, `/last30Days`, `/lastQuarter`, …) and the integrations available to you (reached via the loopback broker) and how to call each. For any time-scoped work, resolve the dates with those skills instead of computing them by hand.\n\n[WORKER COMPLETION] When finished, signal done by sending ONE outbox message to god with \"act\":\"done\" and a short result summary — that releases this ephemeral worker (terminal closed; your branch is handed to god). Do NOT push to any remote; god is the sole integrator.",
+  "hops": 0,
+  "requires_reply": true,
+  "needs_human": false,
+  "created_at": "2026-12-08T05:04:46.689Z"
+}

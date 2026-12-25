@@ -1,0 +1,149 @@
+TAP version 13
+# Subtest: Monsoon Bean - independent E2E review
+    # Subtest: GET / serves the storefront shell
+    ok 1 - GET / serves the storefront shell
+      ---
+      duration_ms: 8.196845
+      type: 'test'
+      ...
+    # Subtest: static assets are served with correct MIME types
+    ok 2 - static assets are served with correct MIME types
+      ---
+      duration_ms: 8.981898
+      type: 'test'
+      ...
+    # Subtest: security headers and HEAD/405 handling
+    ok 3 - security headers and HEAD/405 handling
+      ---
+      duration_ms: 10.704777
+      type: 'test'
+      ...
+    # Subtest: GET /api/health reports the right cafe and port
+    ok 4 - GET /api/health reports the right cafe and port
+      ---
+      duration_ms: 18.986462
+      type: 'test'
+      ...
+    # Subtest: GET /api/info exposes INR, hours and slot tables
+    ok 5 - GET /api/info exposes INR, hours and slot tables
+      ---
+      duration_ms: 35.686827
+      type: 'test'
+      ...
+    # Subtest: GET /api/menu returns a seeded INR menu
+    ok 6 - GET /api/menu returns a seeded INR menu
+      ---
+      duration_ms: 4.936407
+      type: 'test'
+      ...
+    # Subtest: menu filters by category, dietary and search text
+    ok 7 - menu filters by category, dietary and search text
+      ---
+      duration_ms: 26.885434
+      type: 'test'
+      ...
+    # Subtest: availability reflects weekday vs weekend opening slots
+    ok 8 - availability reflects weekday vs weekend opening slots
+      ---
+      duration_ms: 4.814404
+      type: 'test'
+      ...
+    # Subtest: booking validation rejects bad payloads with 400
+    ok 9 - booking validation rejects bad payloads with 400
+      ---
+      duration_ms: 40.543359
+      type: 'test'
+      ...
+    # Subtest: valid booking is created as Pending with a code
+    ok 10 - valid booking is created as Pending with a code
+      ---
+      duration_ms: 5.285846
+      type: 'test'
+      ...
+    # Subtest: capacity is enforced at 20 seats (409) and cancel frees seats
+    ok 11 - capacity is enforced at 20 seats (409) and cancel frees seats
+      ---
+      duration_ms: 21.641232
+      type: 'test'
+      ...
+    # Subtest: weekend 22:00 slot is bookable end-to-end
+    ok 12 - weekend 22:00 slot is bookable end-to-end
+      ---
+      duration_ms: 3.621534
+      type: 'test'
+      ...
+    # Subtest: simultaneous bookings cannot exceed the 20-seat cap
+    ok 13 - simultaneous bookings cannot exceed the 20-seat cap
+      ---
+      duration_ms: 8.783997
+      type: 'test'
+      ...
+    # Subtest: owner auth: 401 without a session, cookie on login, logout
+    ok 14 - owner auth: 401 without a session, cookie on login, logout
+      ---
+      duration_ms: 13.666748
+      type: 'test'
+      ...
+    # Subtest: owner can list/filter bookings with a consistent summary
+    ok 15 - owner can list/filter bookings with a consistent summary
+      ---
+      duration_ms: 6.25076
+      type: 'test'
+      ...
+    # Subtest: owner can confirm/cancel; invalid transitions are rejected
+    ok 16 - owner can confirm/cancel; invalid transitions are rejected
+      ---
+      duration_ms: 12.261092
+      type: 'test'
+      ...
+    # Subtest: re-confirming a cancelled booking enforces the 20-seat cap (DEF-01 fixed)
+    ok 17 - re-confirming a cancelled booking enforces the 20-seat cap (DEF-01 fixed)
+      ---
+      duration_ms: 17.159485
+      type: 'test'
+      ...
+    # Subtest: owner menu CRUD: create, patch, delete
+    ok 18 - owner menu CRUD: create, patch, delete
+      ---
+      duration_ms: 14.837973
+      type: 'test'
+      ...
+    # Subtest: no password or credential leaks in public/ or public APIs
+    ok 19 - no password or credential leaks in public/ or public APIs
+      ---
+      duration_ms: 4.37254
+      type: 'test'
+      ...
+    # Subtest: path traversal cannot escape public/
+    ok 20 - path traversal cannot escape public/
+      ---
+      duration_ms: 14.684713
+      type: 'test'
+      ...
+    # Subtest: unknown API routes return JSON 404
+    ok 21 - unknown API routes return JSON 404
+      ---
+      duration_ms: 1.24135
+      type: 'test'
+      ...
+    # Subtest: data and owner sessions persist across a server restart
+    ok 22 - data and owner sessions persist across a server restart
+      ---
+      duration_ms: 282.417089
+      type: 'test'
+      ...
+    1..22
+ok 1 - Monsoon Bean - independent E2E review
+  ---
+  duration_ms: 720.862196
+  type: 'test'
+  ...
+1..1
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8814.523673
